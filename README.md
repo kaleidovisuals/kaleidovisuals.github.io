@@ -10,7 +10,7 @@ Turn any audio into stunning visuals. Powered by the legendary Milkdrop engine (
 
 ## Download
 
-**[Download KaleidoVisuals v1.0](https://github.com/kaleidovisuals/kaleidovisuals.github.io/releases/latest/download/KaleidoVisuals-v1.0.dmg)** (77 MB)
+**[Download KaleidoVisuals v1.0.1](https://github.com/kaleidovisuals/kaleidovisuals.github.io/releases/latest/download/KaleidoVisuals-v1.0.1.dmg)** (36 MB)
 
 Free. No account needed.
 
