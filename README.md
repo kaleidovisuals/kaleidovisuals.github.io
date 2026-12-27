@@ -4,13 +4,13 @@
 
 Turn any audio into stunning visuals. Powered by the legendary Milkdrop engine (via projectM).
 
-[![Watch the KaleidoVisuals video](kaleidovisuals-video-poster.jpg)](https://kaleido-app-macos.github.io/#video)
+[![Watch the KaleidoVisuals video](kaleidovisuals-video-poster.jpg)](https://kaleidovisuals.github.io/#video)
 
-**[Watch the video](https://kaleido-app-macos.github.io/#video)** (52 seconds, with sound)
+**[Watch the video](https://kaleidovisuals.github.io/#video)** (52 seconds, with sound)
 
 ## Download
 
-**[Download KaleidoVisuals v1.0](https://github.com/kaleido-app-macos/kaleido-app-macos.github.io/releases/latest/download/KaleidoVisuals-v1.0.dmg)** (77 MB)
+**[Download KaleidoVisuals v1.0](https://github.com/kaleidovisuals/kaleidovisuals.github.io/releases/latest/download/KaleidoVisuals-v1.0.dmg)** (77 MB)
 
 Free. No account needed.
 
@@ -45,7 +45,7 @@ Free. No account needed.
 
 ## Licensing
 
-KaleidoVisuals is free to use. See the [Terms and Conditions](https://kaleido-app-macos.github.io/terms.html).
+KaleidoVisuals is free to use. See the [Terms and Conditions](https://kaleidovisuals.github.io/terms.html).
 
 ### Third-Party Libraries
 
@@ -61,7 +61,7 @@ The bundled presets are community-created Milkdrop presets distributed with proj
 ## Contact
 
 - Email: kaleidopro.app@gmail.com
-- Website: [kaleido-app-macos.github.io](https://kaleido-app-macos.github.io)
+- Website: [kaleidovisuals.github.io](https://kaleidovisuals.github.io)
 
 ---
 
